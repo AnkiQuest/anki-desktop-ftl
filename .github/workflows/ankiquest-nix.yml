@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # The flake check, the formatter's check, actionlint and zizmor's security
-# audit (rules in .github/zizmor.yml), in AnkiQuest/Dev's default shell,
+# audit (rules in .github/zizmor.yml), in AnkiQuest/Infra's default shell,
 # through the shared nix-check.yml. It reports as `nix / check`. No path
 # filter, so a ruleset can require it.
 name: nix
@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   nix:
-    uses: AnkiQuest/Dev/.github/workflows/nix-check.yml@master
+    uses: AnkiQuest/Infra/.github/workflows/nix-check.yml@master
     with:
       actionlint: true
       zizmor: true
