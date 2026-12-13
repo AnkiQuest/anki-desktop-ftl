@@ -1,0 +1,19 @@
+AnkiQuest changes
+=================
+
+This repository is AnkiQuest's fork of ankitects/anki-desktop-ftl, which
+has no licence file. Anki's own LICENSE says that its translations are a
+mix of BSD and public domain; they stay so here.
+
+AnkiQuest's additions are licensed under the GNU Affero General Public
+License, version 3 or (at your option) any later version
+(AGPL-3.0-or-later); LICENSES/AGPL-3.0-or-later.txt has its text.
+
+Files added by AnkiQuest (source files carry
+`SPDX-License-Identifier: AGPL-3.0-or-later`):
+
+- .github/dependabot.yml
+- .github/workflows/ankiquest-nix.yml
+- .github/zizmor.yml
+- flake.lock
+- flake.nix
